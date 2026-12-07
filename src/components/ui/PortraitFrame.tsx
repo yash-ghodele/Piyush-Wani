@@ -1,7 +1,8 @@
 "use client";
 
+import { useRef, type MouseEvent } from "react";
 import Image from "next/image";
-import { motion } from "framer-motion";
+import { motion, useMotionValue, useSpring } from "framer-motion";
 import { cn } from "@/lib/utils";
 import { ScientificReticle } from "@/components/ui/ScientificReticle";
 
@@ -19,7 +20,8 @@ type PortraitFrameProps = {
 
 /**
  * Displays an approved portrait photograph when available, or falls back to a
- * restrained Scientific Editorial dossier frame with soft depth and precision rings.
+ * glassmorphic Scientific Editorial dossier frame with visible orbital motion,
+ * floating monogram, and subtle glass tilt.
  */
 export function PortraitFrame({
   src,
@@ -32,13 +34,35 @@ export function PortraitFrame({
   period,
   className,
 }: PortraitFrameProps) {
+  const cardRef = useRef<HTMLElement>(null);
+  const tiltX = useMotionValue(0);
+  const tiltY = useMotionValue(0);
+
+  const smoothTiltX = useSpring(tiltX, { stiffness: 140, damping: 20 });
+  const smoothTiltY = useSpring(tiltY, { stiffness: 140, damping: 20 });
+
+  function handleMouseMove(e: MouseEvent<HTMLElement>) {
+    const el = cardRef.current;
+    if (!el) return;
+    const rect = el.getBoundingClientRect();
+    const px = (e.clientX - rect.left) / rect.width;
+    const py = (e.clientY - rect.top) / rect.height;
+    tiltX.set((0.5 - py) * 5);
+    tiltY.set((px - 0.5) * 5);
+  }
+
+  function handleMouseLeave() {
+    tiltX.set(0);
+    tiltY.set(0);
+  }
+
   if (src) {
     return (
       <motion.figure
         whileHover={{ y: -4 }}
         transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
         className={cn(
-          "relative overflow-hidden rounded-2xl border border-stone/90 bg-white/95 p-3 shadow-[0_14px_40px_-16px_rgba(20,43,58,0.14)] backdrop-blur-xs",
+          "relative overflow-hidden rounded-2xl border border-white/60 bg-white/18 p-3 shadow-[0_18px_50px_-14px_rgba(20,43,58,0.16),inset_0_1px_0_rgba(255,255,255,0.7)] ring-1 ring-inset ring-white/40 backdrop-blur-[8px] backdrop-saturate-150",
           className
         )}
       >
@@ -61,69 +85,90 @@ export function PortraitFrame({
   }
 
   return (
-    <motion.aside
-      aria-label="Academic profile card"
-      whileHover={{ y: -4 }}
-      transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
-      className={cn(
-        "relative overflow-hidden rounded-2xl border border-stone/90 bg-white/95 p-5 sm:p-8 shadow-[0_14px_42px_-16px_rgba(20,43,58,0.13)] backdrop-blur-xs transition-[border-color,box-shadow] duration-300 hover:border-teal/75 hover:shadow-[0_22px_48px_-16px_rgba(20,43,58,0.18)]",
-        className
-      )}
-    >
-      {/* Soft ambient highlight behind reticle */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-10 -top-10 h-44 w-44 rounded-full bg-teal/10 blur-2xl sm:-right-12 sm:-top-12 sm:h-56 sm:w-56"
-      />
+    <div style={{ perspective: 1000 }}>
+      <motion.aside
+        ref={cardRef}
+        aria-label="Academic profile card"
+        onMouseMove={handleMouseMove}
+        onMouseLeave={handleMouseLeave}
+        style={{
+          rotateX: smoothTiltX,
+          rotateY: smoothTiltY,
+          transformStyle: "preserve-3d",
+        }}
+        whileHover={{ y: -5 }}
+        transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+        className={cn(
+          "relative overflow-hidden rounded-2xl border border-white/65 bg-ivory/25 p-5 sm:p-6 shadow-[0_18px_50px_-14px_rgba(48,36,24,0.14),inset_0_1px_0_rgba(255,252,245,0.75)] ring-1 ring-inset ring-white/45 backdrop-blur-[8px] backdrop-saturate-150 transition-[background-color,border-color,box-shadow] duration-300 hover:border-white/85 hover:bg-ivory/35 hover:shadow-[0_24px_60px_-14px_rgba(48,36,24,0.2),inset_0_1px_0_rgba(255,252,245,0.88)]",
+          className
+        )}
+      >
+        {/* Subtle diagonal glass sheen */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-br from-white/28 via-transparent to-ivory/15"
+        />
 
-      {/* Animated Scientific Editorial reticle */}
-      <ScientificReticle className="absolute -right-10 -top-10 h-52 w-52 sm:-right-14 sm:-top-14 sm:h-72 sm:w-72" />
+        {/* Soft warm ambient shimmer pulse inside glass */}
+        <motion.div
+          aria-hidden="true"
+          animate={{
+            opacity: [0.35, 0.72, 0.35],
+            scale: [1, 1.12, 1],
+          }}
+          transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut" }}
+          className="pointer-events-none absolute -right-10 -top-10 h-44 w-44 rounded-full bg-warm/15 blur-2xl sm:-right-12 sm:-top-12 sm:h-56 sm:w-56"
+        />
 
-      <div className="relative flex flex-col justify-between gap-8">
-        <div className="flex items-center justify-between">
-          <span className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-teal-dark">
-            <span
-              aria-hidden="true"
-              className="h-1.5 w-1.5 rounded-full bg-teal-dark shadow-[0_0_0_3px_rgba(54,91,87,0.15)]"
-            />
-            Academic Dossier
-          </span>
-          <span className="rounded-md border border-stone bg-ivory/90 px-2 py-0.5 font-mono text-[11px] text-navy">
-            {period}
-          </span>
-        </div>
+        {/* Animated Scientific Editorial reticle */}
+        <ScientificReticle className="absolute -right-8 -top-8 h-56 w-56 sm:-right-12 sm:-top-12 sm:h-76 sm:w-76" />
 
-        <div className="py-3">
-          <motion.div
-            animate={{ y: [0, -3, 0] }}
-            transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-            className="inline-flex h-16 w-16 items-center justify-center rounded-xl border border-stone bg-ivory font-serif text-2xl font-semibold tracking-tight text-navy shadow-[0_4px_14px_-4px_rgba(20,43,58,0.08)]"
-          >
-            {monogram}
-          </motion.div>
-          <p className="mt-5 font-serif text-2xl leading-snug text-navy">
-            {fullName}
-          </p>
-          <p className="mt-2 font-mono text-xs leading-relaxed text-teal-dark">
-            {descriptor}
-          </p>
-        </div>
-
-        <dl className="grid grid-cols-1 gap-3 border-t border-stone pt-5 text-sm">
-          <div>
-            <dt className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-              Program
-            </dt>
-            <dd className="mt-0.5 font-medium text-navy">{degree}</dd>
+        <div className="relative flex flex-col justify-between gap-5">
+          <div className="flex items-start justify-between gap-4">
+            <motion.div
+              animate={{
+                y: [0, -5, 0],
+                boxShadow: [
+                  "0 6px 18px -6px rgba(20,43,58,0.12), inset 0 1px 0 rgba(255,255,255,0.75)",
+                  "0 14px 26px -8px rgba(54,91,87,0.24), inset 0 1px 0 rgba(255,255,255,0.9)",
+                  "0 6px 18px -6px rgba(20,43,58,0.12), inset 0 1px 0 rgba(255,255,255,0.75)",
+                ],
+              }}
+              transition={{ duration: 4.2, repeat: Infinity, ease: "easeInOut" }}
+              className="inline-flex h-14 w-14 items-center justify-center rounded-xl border border-white/75 bg-white/40 font-serif text-xl font-semibold tracking-tight text-navy backdrop-blur-md"
+            >
+              {monogram}
+            </motion.div>
+            <span className="rounded-md border border-white/65 bg-white/35 px-2.5 py-0.5 font-mono text-[11px] text-navy backdrop-blur-sm">
+              {period}
+            </span>
           </div>
+
           <div>
-            <dt className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-              Institution
-            </dt>
-            <dd className="mt-0.5 text-charcoal">{institution}</dd>
+            <p className="font-serif text-2xl leading-snug text-navy">
+              {fullName}
+            </p>
+            <p className="mt-2 font-mono text-xs leading-relaxed text-teal-dark">
+              {descriptor}
+            </p>
           </div>
-        </dl>
-      </div>
-    </motion.aside>
+
+          <dl className="grid grid-cols-1 gap-3 border-t border-navy/12 pt-5 text-sm">
+            <div>
+              <dt className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
+                Program
+              </dt>
+              <dd className="mt-0.5 font-medium text-navy">{degree}</dd>
+            </div>
+            <div>
+              <dt className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
+                Institution
+              </dt>
+              <dd className="mt-0.5 text-charcoal">{institution}</dd>
+            </div>
+          </dl>
+        </div>
+      </motion.aside>
+    </div>
   );
 }
