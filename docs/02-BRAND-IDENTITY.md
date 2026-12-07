@@ -1,6 +1,6 @@
 # Piyush Wani --- Brand Identity
 
-**Status:** Proposed direction for client approval\
+**Status:** Implemented in initial release (portrait photo optional/pending)\
 **Brand type:** Personal professional identity
 
 ------------------------------------------------------------------------
@@ -196,10 +196,10 @@ signature. - Research profile links, when available.
 
 ## 9. Approval checklist
 
--   [ ] Public display name approved.
--   [ ] Professional descriptor approved.
--   [ ] Hero headline and biography approved.
--   [ ] Research interests confirmed.
--   [ ] Colour palette and typography approved.
--   [ ] Portrait and image permissions confirmed.
--   [ ] Claims and credentials checked against evidence.
+-   [x] Public display name approved (`Piyush Wani` / `Piyush Rajendrakumar Wani`).
+-   [x] Professional descriptor approved.
+-   [x] Hero headline and biography integrated from résumé baseline.
+-   [x] Research interests confirmed.
+-   [x] Colour palette and typography implemented (`Playfair Display`, `Inter`, `IBM Plex Mono`).
+-   [ ] Standalone portrait image file and permissions confirmed (fallback Academic Dossier card active).
+-   [x] Baseline claims and credentials checked against résumé and LinkedIn records.

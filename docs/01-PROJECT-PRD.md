@@ -2,10 +2,10 @@
 
 ## Product Requirements Document (PRD)
 
-**Status:** Strategy baseline / ready for content validation\
+**Status:** Initial build complete / verified résumé and LinkedIn baseline integrated\
 **Product:** Personal professional portfolio website\
 **Primary subject:** Piyush Rajendrakumar Wani\
-**Version:** 1.0
+**Version:** 1.1
 
 ------------------------------------------------------------------------
 
@@ -119,27 +119,39 @@ independently confirmed.
 
 ## 7. Initial content baseline
 
-The following details are taken from the résumé supplied for this
-project and must be checked with Piyush before publication:
+The following details are verified from the supplied résumé PDF and
+Piyush's LinkedIn activity:
 
--   B.Pharm, University Department of Pharmaceutical Sciences, MGM
-    University; listed period 2023--2027; CGPA 8.0.
--   Internship at Adora Products Pvt. Ltd. in June 2026; résumé lists
-    Quality Management System, Quality Assurance, and documentation.
+-   B.Pharm, University Department of Pharmaceutical Sciences (UDPS), MGM
+    University, Chhatrapati Sambhajinagar; period 2023–2027; CGPA 8.0.
+    Earlier education: HSC (S. D. V. College, 2023, 79.33%) and SSC
+    (Saraswati Bhuvan High School, 2021, 85.60%).
+-   Internship at Adora Products Pvt. Ltd. (MIDC, Ranjangaon
+    [Shenpunji], Waluj, Maharashtra) in June 2026; Quality Management
+    System (QMS), Quality Assurance (QA), and documentation.
 -   Article titled "CRISPR-Cas9: Origin & Applications of a Gene Editing
     Tool" listed as at peer-review stage with Bentham Science
     Publishers.
--   Participation in World Bank Group Youth Summit 2026, described in
-    the résumé as a virtual delegate.
--   Participation in a two-day international conference on "Dissolution
-    Testing & Bioavailability in Drug Development."
--   Participation in Academy on Ecology by India Peace Center.
--   United Nations Volunteer entry and volunteering at MAHA APTICON
-    2025.
+-   Participation in World Bank Group Youth Summit 2026 (WBGYS26) on
+    11–12 June 2026 as a virtual delegate representing India ("FutureWorks:
+    Designing Jobs for the Digital Age").
+-   Participation in Two Days International Conference on "Dissolution
+    Testing & Bioavailability in Drug Development" at Srinath College of
+    Pharmacy (in association with DBATU Lonere & IPA Aurangabad Branch;
+    listed as March 2026 on résumé / 8–9 June 2026 on LinkedIn post).
+-   Participation in Academy on Ecology by India Peace Centre (IPC),
+    Nagpur at Bhubaneswar, Odisha (25–29 March 2026), representing MGM
+    SDG Action Lab, MGM Trust.
+-   Pharmaceutical Waste (Blister Packs) Management Initiative (Sept–Oct
+    2025) with UDPS & MGM SDG Action Lab.
+-   United Nations Volunteer (UNV) and volunteering at MAHA APTICON
+    2025 (APTI, in the presence of the President of PCI).
 -   Skills listed include literature research/article writing, SEO, data
-    analysis, business pitch deck designing, English certification, and
-    typing at 40 wpm.
--   Languages listed: English, Hindi, Marathi.
+    analysis, business pitch deck designing & graphic design,
+    problem-solving & project management, and Government-certified
+    English typing (40 wpm).
+-   Public contact links integrated: email, phone, LinkedIn profile, and
+    downloadable résumé PDF.
 
 Do not infer additional responsibilities, outcomes, awards, authorship
 position, publication acceptance, or technical competencies from these
@@ -264,14 +276,10 @@ check.
 
 ## 13. Open questions
 
-1.  What career opportunities should the portfolio support first:
-    industry roles, research, higher studies, or all equally?
-2.  What research topics does Piyush genuinely want to pursue?
-3.  Is the CRISPR-Cas9 manuscript still under peer review, and what
-    bibliographic details may be disclosed?
-4.  Can he provide internship tasks, dates, certificate and any approved
-    photographs?
-5.  Which contact details and social profiles may be published?
-6.  Does he have academic projects, presentations, posters, or
-    additional work not shown in the résumé?
-7.  What domain name does he prefer?
+1.  Should the Dissolution Testing conference display `March 2026` (per
+    résumé) or `8–9 June 2026` (per LinkedIn post)?
+2.  Is the CRISPR-Cas9 manuscript still under peer review, and what
+    bibliographic details (authors, DOI) may be disclosed on acceptance?
+3.  Can Piyush provide a standalone portrait photo file (`public/images/`)
+    and any approved Adora Products internship tasks or certificates?
+4.  What custom domain name does he prefer for Vercel deployment?

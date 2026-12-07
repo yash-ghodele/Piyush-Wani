@@ -101,44 +101,45 @@ opportunities, and collaborations.
 ## 4. Content inventory
 
   -----------------------------------------------------------------------
-  Content item            Source status           Needed before launch
+  Content item            Source status           Verification state
   ----------------------- ----------------------- -----------------------
-  Name and contact        In résumé               Confirm public contact
-                                                  details
+  Name and contact        Résumé & user input     Email, phone & résumé
+                                                  PDF wired
 
-  B.Pharm education       In résumé               Confirm dates and
-                                                  current CGPA
+  B.Pharm, HSC, SSC       Résumé                  Dates, institutions &
+  education                                       results integrated
 
-  Adora internship        In résumé               Tasks, role title,
-                                                  evidence and approved
-                                                  photos
+  Adora internship        Résumé                  Waluj MIDC location &
+                                                  QMS/QA/documentation
+                                                  wired; task specifics
+                                                  optional
 
-  CRISPR-Cas9 article     In résumé               Current review status,
-                                                  author details,
-                                                  approved summary
+  CRISPR-Cas9 article     Résumé                  Peer-review stage
+                                                  wired; DOI/authors
+                                                  pending acceptance
 
-  World Bank Group Youth  In résumé               Confirm participation
-  Summit                                          wording and virtual
-                                                  format
+  World Bank Group Youth  Résumé & LinkedIn       11–12 June 2026 virtual
+  Summit                                          delegate confirmed
 
-  Dissolution Testing     In résumé               Confirm date, role and
-  conference                                      certificate
+  Dissolution Testing     Résumé & LinkedIn       Organizer/topics wired;
+  conference                                      confirm March vs June
+                                                  2026 date
 
-  Academy on Ecology      In résumé               Confirm exact organizer
-                                                  name and participation
-                                                  details
+  Academy on Ecology      Résumé & LinkedIn       25–29 March 2026 (IPC,
+                                                  Odisha) confirmed
 
-  MAHA APTICON            In résumé               Confirm volunteer
-  volunteering                                    responsibilities
+  Blister Packs project   LinkedIn                Sept–Oct 2025 UDPS &
+                                                  IBT outreach integrated
 
-  Skills                  In résumé               Confirm proficiency and
-                                                  examples
+  MAHA APTICON & UNV      Résumé                  APTI/PCI & UNV roles
+                                                  integrated
 
-  Languages               In résumé               Confirm preferred
-                                                  proficiency labels
+  Skills                  Résumé & LinkedIn       Govt-certified English
+                                                  Typing (40 WPM) &
+                                                  graphic design wired
 
-  LinkedIn                Shared profile URL      Confirm URL and profile
-                                                  details
+  LinkedIn                Verified profile URL    Linked & wired in
+                                                  Contact & JSON-LD
   -----------------------------------------------------------------------
 
 ## 5. Research content template
@@ -178,27 +179,29 @@ and what Piyush did.
 
 The résumé lists: - Literature research / article writing. - Search
 Engine Optimization (SEO). - Data analysis. - Business pitch deck
-designing. - Government-certified English. - Typing speed of 40 wpm.
+designing. - Government-certified English typing (40 wpm speed).
+LinkedIn additionally lists freelance graphic design, and the résumé
+profile notes problem-solving, teamwork, and project management.
 
 Suggested grouping: - Research and communication. - Analytical and
 digital. - Professional and presentation.
 
-Confirm the meaning of "Government Certified in English," the issuing
-body, and any credential details before presenting it as a
-certification. Add software, laboratory methods, or pharmaceutical
-technical skills only if Piyush confirms them.
+Standalone languages block was removed per client preference. Add
+laboratory methods or pharmaceutical software skills only if Piyush
+confirms them.
 
 ## 9. Asset checklist
 
 ### Required
 
--   [ ] Approved portrait photograph.
--   [ ] Approved public email address.
--   [ ] LinkedIn URL.
--   [ ] Approved short biography.
--   [ ] Current education details.
--   [ ] Research status and approved description.
--   [ ] Internship details.
+-   [ ] Standalone approved portrait image file (`public/images/`).
+-   [x] Approved public email address (`piyushwani345@gmail.com`) and phone (`+91 7499397192`).
+-   [x] LinkedIn URL (`https://www.linkedin.com/in/piyush-wani-36b92132a/`).
+-   [x] Approved short biography & résumé profile.
+-   [x] Current education details (B.Pharm, HSC, SSC).
+-   [x] Research status and conservative description.
+-   [x] Internship details & Waluj MIDC location.
+-   [x] Résumé PDF for download (`public/documents/piyush-wani-resume.pdf`).
 
 ### Helpful
 

@@ -19,21 +19,24 @@
   -----------------------------------------------------------------------
   Layer                   Choice                  Reason
   ----------------------- ----------------------- -----------------------
-  Framework               Next.js (App Router)    Routing, metadata and
+  Framework               Next.js 16 (App Router) Routing, metadata and
                                                   static rendering
 
   Language                TypeScript              Safer content and
                                                   component contracts
 
-  Styling                 Tailwind CSS            Consistent responsive
-                                                  styling
+  Styling                 Tailwind CSS v4 +       Consistent responsive
+                          shadcn/ui (Radix UI)    styling & accessible
+                                                  primitives
 
-  Motion                  Framer Motion, optional Restrained transitions
+  Motion                  Framer Motion           Flowing contours, soft
+                                                  ambient glow &
+                                                  transitions
 
   Icons                   Lucide                  Consistent interface
                                                   icons
 
-  Content                 Typed local data / MDX  Simple content
+  Content                 Typed TypeScript data   Simple content
                                                   management
 
   Hosting                 Vercel                  Straightforward Next.js
@@ -62,14 +65,17 @@ protection. - Analytics after selecting a privacy-appropriate provider.
 ``` text
 piyush-portfolio/
 ├── public/
-│   ├── images/
-│   ├── documents/
-│   └── favicon/
+│   └── documents/
+│       └── piyush-wani-resume.pdf
 ├── src/
 │   ├── app/
 │   │   ├── layout.tsx
 │   │   ├── page.tsx
 │   │   ├── globals.css
+│   │   ├── icon.tsx
+│   │   ├── opengraph-image.tsx
+│   │   ├── robots.ts
+│   │   ├── sitemap.ts
 │   │   ├── research/
 │   │   │   └── [slug]/
 │   │   │       └── page.tsx
@@ -83,6 +89,7 @@ piyush-portfolio/
 │   │   └── ui/
 │   ├── content/
 │   │   ├── profile.ts
+│   │   ├── interests.ts
 │   │   ├── education.ts
 │   │   ├── research.ts
 │   │   ├── experience.ts
@@ -93,6 +100,7 @@ piyush-portfolio/
 │   │   └── utils.ts
 │   └── types/
 │       └── portfolio.ts
+├── components.json
 ├── next.config.ts
 ├── package.json
 └── README.md
@@ -110,14 +118,27 @@ Use typed data structures so content and presentation remain separate.
 ``` ts
 type Profile = {
   name: string;
+  fullName: string;
   displayName: string;
+  monogram: string;
   descriptor: string;
+  eyebrow: string;
   headline: string;
-  summary: string;
+  heroSummary: string;
+  introHeading: string;
+  introTheme: string;
+  introBody: string;
+  shortBio: string;
+  contactHeading: string;
+  contactBody: string;
   portrait?: string;
+  portraitAlt?: string;
   email?: string;
+  phone?: string;
   linkedinUrl?: string;
   resumeUrl?: string;
+  orcidUrl?: string;
+  location?: string;
 };
 ```
 

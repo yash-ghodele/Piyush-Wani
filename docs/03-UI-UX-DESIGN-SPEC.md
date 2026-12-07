@@ -18,15 +18,18 @@
 
 ### Primary navigation
 
--   Home
--   About
--   Research
--   Experience
--   Highlights
--   Contact
+Ordered to match the vertical flow of the homepage:
 
-Use anchor navigation on the homepage. Dedicated detail routes may be
-used for research entries and selected experience items.
+-   Home (`/#top`)
+-   Research (`/#research`)
+-   Experience (`/#experience`)
+-   Highlights (`/#highlights`)
+-   About (`/#about`)
+-   Contact (`/#contact`)
+
+Use anchor navigation on the homepage with scrollspy active-state
+tracking. Dedicated detail routes are used for research entries and
+selected experience items.
 
 ### Recommended routes
 
@@ -98,10 +101,14 @@ details.
 
 ### G. Milestones and participation
 
-A timeline or compact grouped list: - World Bank Group Youth Summit 2026
---- virtual delegate, as described in résumé. - International conference
-on Dissolution Testing & Bioavailability in Drug Development. - Academy
-on Ecology --- India Peace Center. - MAHA APTICON 2025 volunteering.
+An interactive filterable timeline (`All`, `Summits & Conferences`,
+`Training`, `Volunteering`) with a vertical timeline rail: - World Bank
+Group Youth Summit 2026 (WBGYS26) --- virtual delegate. - Two Days
+International Conference on Dissolution Testing & Bioavailability in Drug
+Development --- participant. - Academy on Ecology --- India Peace Center
+(25–29 March 2026). - Pharmaceutical Waste (Blister Packs) Management
+Initiative --- volunteer & presenter. - MAHA APTICON 2025 --- volunteer. -
+United Nations Volunteer (UNV) --- volunteer.
 
 Use precise labels: participant, delegate, volunteer, attendee, or award
 recipient only as appropriate.
@@ -109,26 +116,26 @@ recipient only as appropriate.
 ### H. About and education
 
 -   Short personal story.
--   B.Pharm education.
--   Institution and dates.
--   Academic result, after confirmation.
--   Earlier education may be summarized or omitted if it does not
-    support the intended story.
+-   B.Pharm education (UDPS, MGM University, 2023–2027, CGPA 8.0).
+-   Earlier education (HSC 2023, SSC 2021) summarized compactly beneath
+    the primary degree.
 
 ### I. Skills
 
 Group into: - Research and communication. - Analytical and digital. -
-Professional skills.
+Professional and presentation.
 
 Only include skills Piyush can discuss confidently. "Technical skills"
 in the résumé includes non-laboratory capabilities, so use a more
-accurate heading such as "Skills and capabilities."
+accurate heading such as "Skills and capabilities." (Standalone
+languages block omitted per client preference.)
 
 ### J. Contact
 
--   Email CTA.
+-   Email CTA (`mailto:` + copy-to-clipboard).
+-   Phone CTA (`tel:` + copy-to-clipboard).
 -   LinkedIn link.
--   Optional downloadable résumé.
+-   Downloadable résumé PDF (`public/documents/piyush-wani-resume.pdf`).
 -   Short invitation for professional enquiries.
 
 ## 4. Layout and grid
@@ -191,14 +198,20 @@ accurate heading such as "Skills and capabilities."
 
 ## 6. Interaction and motion
 
-Use restrained motion: - Short fade/translate reveals when sections
-enter view. - Subtle hover treatment on links and cards. - Smooth anchor
-scrolling, respecting reduced-motion settings. - Clear focus states. -
-No motion required to access information.
+Use restrained, fluid motion governed by `MotionConfig reducedMotion="user"`:
+-   Seamless parallel flowing SVG wave ribbons and cursor-reactive soft
+    radial light wash in the Hero backdrop.
+-   Scroll-progress indicator and scrollspy active-section pill in header.
+-   Soft ambient gradient washes (`AmbientGlow`) and pointer-tracking
+    `SpotlightCard` sheen on elevated white surfaces.
+-   Short fade/translate reveals when sections enter view.
+-   Interactive milestone category filter tabs (`Tabs`) and tactile button
+    hover/press states.
+-   No motion required to access information.
 
 Avoid: - Scroll hijacking. - Long intro animations. - Constantly moving
-scientific particles. - Parallax that harms mobile performance. -
-Animated counters without meaningful verified data.
+scientific particles or cluttered grid dots. - Heavy parallax that harms
+mobile performance. - Animated counters without meaningful verified data.
 
 ## 7. Accessibility
 

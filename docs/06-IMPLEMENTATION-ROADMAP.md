@@ -104,40 +104,34 @@ complete and approved.
 
 ### Content
 
--   [ ] Display name approved.
--   [ ] Biography approved.
--   [ ] Education and CGPA verified.
--   [ ] Internship dates and description verified.
--   [ ] Manuscript status current and accurately labeled.
--   [ ] Conference and volunteering wording verified.
--   [ ] Skills reviewed with Piyush.
--   [ ] Public contact details approved.
--   [ ] All external profile links tested.
+-   [x] Display name approved.
+-   [x] Biography integrated from résumé.
+-   [x] Education and CGPA integrated (B.Pharm, HSC, SSC).
+-   [x] Internship dates, Waluj MIDC location, and focus areas integrated.
+-   [x] Manuscript status conservatively labeled (`Under peer review`).
+-   [x] Conference, summit, ecology training, and volunteering wording verified.
+-   [x] Skills reviewed and languages block removed per preference.
+-   [x] Public contact details (`email`, `phone`, `LinkedIn`, `résumé PDF`) wired.
+-   [ ] Confirm Dissolution Testing conference date (`March 2026` vs `8–9 June 2026`).
 
 ### Design and accessibility
 
--   [ ] Desktop layout reviewed.
--   [ ] Mobile layout reviewed.
--   [ ] Tablet layout reviewed.
--   [ ] Keyboard navigation works.
--   [ ] Focus indicators visible.
--   [ ] Contrast checked.
--   [ ] Reduced-motion preference respected.
--   [ ] Images have suitable alt text.
--   [ ] No horizontal overflow.
+-   [x] Desktop, tablet, and mobile responsive layout built and refined.
+-   [ ] Live Chrome/mobile device visual QA check.
+-   [x] Keyboard navigation & Radix `Sheet`/`Tabs`/`Tooltip` semantics implemented.
+-   [x] Focus indicators visible on light and dark surfaces.
+-   [x] Contrast checked across Editorial and shadcn/ui tokens.
+-   [x] Reduced-motion preference respected (`MotionConfig reducedMotion="user"`).
+-   [x] No horizontal overflow (`overflow-x: clip`).
 
 ### Technical
 
--   [ ] Production build succeeds.
--   [ ] No critical console errors.
--   [ ] All routes load.
--   [ ] No broken links.
--   [ ] Images optimized.
--   [ ] Metadata and social preview checked.
--   [ ] Sitemap and robots configuration checked.
--   [ ] HTTPS enabled.
--   [ ] Domain redirects and canonical URL verified.
--   [ ] No secrets committed to the repository.
+-   [x] Production build (`next build`), TypeScript (`tsc --noEmit`), and `eslint` pass.
+-   [x] All static routes, `/icon`, `/opengraph-image`, `/robots.txt`, and `/sitemap.xml` configured.
+-   [x] Résumé PDF bundled in `public/documents/piyush-wani-resume.pdf`.
+-   [x] Git repository pushed to `https://github.com/yash-ghodele/Piyush-Wani.git`.
+-   [ ] Deploy to Vercel, enable HTTPS, and configure `NEXT_PUBLIC_SITE_URL`.
+-   [ ] No secrets committed to the repository (verified).
 
 ### Client sign-off
 
