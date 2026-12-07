@@ -5,32 +5,32 @@ export const interestAreas: InterestArea[] = [
     id: "pharmaceutical-sciences",
     index: "01",
     title: "Pharmaceutical Sciences",
-    tag: "Core Academic Foundation",
+    tag: "Foundation",
     description:
-      "Building foundational understanding across pharmaceutical concepts, drug development fundamentals, quality systems, and regulatory documentation practices.",
+      "Drug development fundamentals, quality systems, and regulatory documentation.",
   },
   {
     id: "research-communication",
     index: "02",
     title: "Research & Scientific Communication",
-    tag: "Literature & Writing",
+    tag: "Literature",
     description:
-      "Exploring structured literature review, scientific article drafting, and clear synthesis of biomedical and pharmaceutical topics for peer audiences.",
+      "Structured literature review, scientific writing, and biomedical synthesis.",
   },
   {
     id: "healthcare-innovation",
     index: "03",
     title: "Healthcare Innovation",
-    tag: "Emerging Ideas",
+    tag: "Emerging",
     description:
-      "Following emerging tools and biotechnological approaches—such as gene-editing systems and modern therapeutic concepts—that are shaping future healthcare.",
+      "Gene-editing tools and emerging therapeutic concepts shaping healthcare.",
   },
   {
     id: "sustainability-impact",
     index: "04",
     title: "Sustainability & Wider Impact",
-    tag: "Community & Dialogue",
+    tag: "Community",
     description:
-      "Participating in youth summits, ecological training, and pharmacy community volunteering to connect scientific learning with broader societal context.",
+      "Youth summits, ecological training, and pharmaceutical sustainability.",
   },
 ];

@@ -8,15 +8,14 @@ export const researchItems: ResearchItem[] = [
     publisher: "Bentham Science Publishers",
     status: "under-review",
     statusLabel: "Under peer review",
-    statusLastVerified: "Listed as Present (peer-review stage) in résumé",
+    statusLastVerified: "Peer-review stage (résumé baseline)",
     summary:
-      "A compiled review article exploring the origins and applications of the CRISPR-Cas9 gene-editing system, currently listed at the peer-review stage of publication with Bentham Science Publishers.",
+      "Compiled review article on the origins and applications of CRISPR-Cas9, currently under peer review with Bentham Science Publishers.",
     scopeNotes: [
-      "Literature-based compiled review examining the biological origins of the CRISPR-Cas9 system and its evolving applications.",
-      "Manuscript status is reported conservatively as under peer review until formal editorial acceptance or publication is confirmed.",
-      "Bibliographic details such as full author order, DOI, and publication date will be added only upon publication or client verification.",
+      "Examines the biological origins of CRISPR-Cas9 and its evolving applications.",
+      "Author list, DOI, and publication date will be added upon formal publication.",
     ],
     verificationNote:
-      "Listed as at peer-review stage with Bentham Science Publishers in the supplied résumé. Abstract, findings, and citation details are intentionally withheld pending formal publication and author approval.",
+      "Listed at peer-review stage with Bentham Science Publishers. Full manuscript findings and citation details remain unpublished pending review.",
   },
 ];

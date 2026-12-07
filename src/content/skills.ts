@@ -4,26 +4,26 @@ export const skillGroups: SkillGroupData[] = [
   {
     id: "research-communication",
     title: "Research & Communication",
-    description: "Scientific reading, structured writing, and collaboration.",
+    description: "Scientific reading, writing, and collaboration.",
     items: [
       {
         name: "Literature research & article writing",
-        note: "Applied in academic coursework and review manuscript preparation",
+        note: "Academic coursework and review manuscripts",
       },
       {
         name: "Scientific communication & teamwork",
-        note: "Developed through academic presentations, conferences, and SDG initiatives",
+        note: "Conferences, presentations, and SDG initiatives",
       },
     ],
   },
   {
     id: "analytical-digital",
     title: "Analytical & Digital",
-    description: "Structured analysis, digital reach, and documentation fluency.",
+    description: "Data analysis, SEO, and certified documentation speed.",
     items: [
       {
         name: "Data analysis",
-        note: "Interpreting structured academic and scientific information",
+        note: "Structured academic and scientific interpretation",
       },
       {
         name: "Search Engine Optimization (SEO)",
@@ -31,22 +31,21 @@ export const skillGroups: SkillGroupData[] = [
       },
       {
         name: "Government Certified in English Typing (40 WPM)",
-        note: "Certified typing proficiency listed on baseline résumé",
       },
     ],
   },
   {
     id: "professional-presentation",
     title: "Professional & Presentation",
-    description: "Visual communication, planning, and structured problem-solving.",
+    description: "Visual storytelling and project execution.",
     items: [
       {
         name: "Business pitch deck designing & graphic design",
-        note: "Structuring concise narrative, visual slides, and freelance design",
+        note: "Slide architecture and freelance visual design",
       },
       {
         name: "Problem-solving & project management",
-        note: "Applied in student initiatives and campus presentations",
+        note: "Student initiatives and event coordination",
       },
     ],
   },

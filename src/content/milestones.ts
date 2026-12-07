@@ -4,35 +4,33 @@ export const milestones: Milestone[] = [
   {
     id: "world-bank-youth-summit-2026",
     title: "World Bank Group Youth Summit 2026 (WBGYS26)",
-    organization: "World Bank Group · Washington, D.C., USA (Virtual)",
+    organization: "World Bank Group · Washington, D.C. (Virtual)",
     date: "11–12 June 2026",
     category: "summit",
     participationType: "Virtual delegate",
     description:
-      "Participated as a virtual delegate representing India under the theme \"FutureWorks: Designing Jobs for the Digital Age,\" engaging with global sessions on digital transformation, inclusive employment, entrepreneurship, and sustainable development.",
+      "Represented India virtually under the theme \"FutureWorks: Designing Jobs for the Digital Age.\"",
   },
   {
     id: "dissolution-testing-conference",
     title:
-      "Two Days International Conference on \"Dissolution Testing & Bioavailability in Drug Development\"",
-    organization:
-      "Srinath College of Pharmacy · DBATU Lonere & IPA (Aurangabad Branch)",
+      "International Conference on \"Dissolution Testing & Bioavailability in Drug Development\"",
+    organization: "Srinath College of Pharmacy · DBATU & IPA (Aurangabad)",
     date: "March 2026",
     category: "conference",
     participationType: "Participant",
     description:
-      "Participated in the two-day international conference focused on dissolution testing, bioavailability, Intellectual Property Rights (IPR), industrial drug development applications, and global standards.",
+      "Two-day conference covering dissolution testing, bioavailability, IPR, and global industry standards.",
   },
   {
     id: "academy-on-ecology",
     title: "Academy on Ecology – India Peace Center",
-    organization:
-      "India Peace Centre (IPC), Nagpur · Bhubaneswar, Odisha",
+    organization: "India Peace Centre (IPC), Nagpur · Bhubaneswar, Odisha",
     date: "25–29 March 2026",
     category: "certification",
     participationType: "Participant",
     description:
-      "Selected among ~30 participants nationwide to represent MGM SDG Action Lab (MGM Trust) in the national training program centered on Climate Change, UN SDGs, COP policy mechanisms, and water management (including exposure visits to ICAR–IIWM and Doordarshan Kendra Bhubaneswar), followed by a sharing session at UDPS, MGM University.",
+      "Represented MGM SDG Action Lab on climate policy, UN SDGs, and water management, with ICAR–IIWM and Doordarshan exposure visits.",
   },
   {
     id: "blister-pack-waste-initiative",
@@ -42,7 +40,7 @@ export const milestones: Milestone[] = [
     category: "volunteering",
     participationType: "Volunteer & Presenter",
     description:
-      "Co-presented a project on blister-pack recycling and pharmaceutical waste sustainability at UDPS (15 Sept 2025), and led peer awareness outreach with Mechanical Engineering and Biotechnology students at IBT, MGM University (11 Oct 2025).",
+      "Co-presented blister-pack recycling at UDPS and led sustainability outreach at IBT, MGM University.",
   },
   {
     id: "maha-apticon-2025",
@@ -52,7 +50,7 @@ export const milestones: Milestone[] = [
     category: "volunteering",
     participationType: "Volunteer",
     description:
-      "Volunteered in MAHA APTICON 2025 organized by the Association of Pharmaceutical Teachers of India (APTI), held in the presence of the President of the Pharmacy Council of India (PCI).",
+      "Volunteered at APTI's state convention in the presence of the Pharmacy Council of India (PCI) President.",
   },
   {
     id: "un-volunteer",
@@ -62,6 +60,6 @@ export const milestones: Milestone[] = [
     category: "volunteering",
     participationType: "Volunteer",
     description:
-      "Contributed through volunteering participation aligned with community service and civic engagement initiatives.",
+      "Contributed to community service and civic engagement initiatives.",
   },
 ];

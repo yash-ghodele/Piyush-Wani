@@ -10,15 +10,14 @@ export const experienceList: Experience[] = [
     startDate: "2026-06",
     location: "MIDC, Ranjangaon (Shenpunji), Waluj, Maharashtra",
     description:
-      "Completed industry internship exposure focused on Quality Management System (QMS), Quality Assurance (QA), and pharmaceutical documentation workflows.",
+      "Industry internship focused on Quality Management System (QMS), Quality Assurance (QA), and documentation.",
     focusAreas: [
       "Quality Management System (QMS)",
       "Quality Assurance (QA)",
       "Documentation",
     ],
     contextNotes: [
-      "Focused on Quality Management System (QMS), Quality Assurance (QA), and documentation practices at Adora Products Pvt. Ltd., Waluj MIDC.",
-      "Additional task specifics, process tooling, and verified learning reflections can be added upon client confirmation.",
+      "Observed and supported quality systems and structured documentation workflows at Waluj MIDC.",
     ],
   },
 ];

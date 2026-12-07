@@ -14,7 +14,6 @@ export const defaultMetadata: Metadata = {
   description: profile.shortBio,
   keywords: [
     "Piyush Wani",
-    "Piyush Rajendrakumar Wani",
     "Pharmaceutical Sciences",
     "B.Pharm",
     "MGM University",

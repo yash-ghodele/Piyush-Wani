@@ -11,7 +11,7 @@ export const educationList: Education[] = [
     periodLabel: "2023–2027",
     location: "Chhatrapati Sambhajinagar, Maharashtra",
     result: "CGPA 8.0",
-    resultNote: "Ongoing undergraduate record",
+    resultNote: "Ongoing",
   },
   {
     institution: "S. D. V. College",

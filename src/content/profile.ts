@@ -2,7 +2,7 @@ import type { Profile } from "@/types/portfolio";
 
 export const profile: Profile = {
   name: "Piyush Wani",
-  fullName: "Piyush Rajendrakumar Wani",
+  fullName: "Piyush Wani",
   displayName: "Piyush Wani",
   monogram: "PW",
   descriptor: "Pharmaceutical Sciences | Research | Healthcare Innovation",
@@ -10,19 +10,17 @@ export const profile: Profile = {
   headline:
     "Exploring pharmaceutical science. Building a future in research and innovation.",
   heroSummary:
-    "I'm Piyush Wani, a Bachelor of Pharmacy student interested in pharmaceutical science, research, and the evolving landscape of healthcare. Through academic learning, industry exposure, and wider initiatives, I'm continuing to build my understanding of the field.",
+    "I'm Piyush Wani, a B.Pharm student focused on pharmaceutical research, quality systems, and sustainable healthcare innovation.",
   introHeading: "A growing perspective on pharmaceutical sciences.",
-  introTheme:
-    "A learning journey shaped by science, research, and real-world exposure.",
+  introTheme: "Shaped by science, research, and real-world exposure.",
   introBody:
-    "My academic journey has introduced me to the many dimensions of pharmaceutical sciences—from quality systems and documentation to scientific literature and emerging areas of research. I value opportunities that connect learning with practical exposure and broader conversations around healthcare and sustainability.",
+    "Connecting B.Pharm coursework with industry quality assurance exposure, scientific review writing, and sustainability initiatives.",
   shortBio:
-    "Piyush Rajendrakumar Wani is a B.Pharm student at the University Department of Pharmaceutical Sciences (UDPS), MGM University, with a strong interest in pharmaceutical research, sustainable healthcare, and innovation. His profile combines academic training, quality systems and documentation exposure, scientific review writing, SDG-focused national programs, and volunteering.",
-  contactHeading:
-    "Let's connect around science, research, and new opportunities.",
+    "B.Pharm student at UDPS, MGM University, combining academic training, QMS/QA exposure, scientific writing, and SDG-focused volunteering.",
+  contactHeading: "Let's connect around science and new opportunities.",
   contactBody:
-    "Open to relevant professional conversations, internship and research learning opportunities, and academic or industry collaborations.",
-  // Populate these fields once client-approved assets and public links are confirmed:
+    "Open to internships, research collaborations, and professional conversations.",
+  // Populate portrait once an approved image file is added to public/images/:
   portrait: undefined,
   portraitAlt: "Portrait of Piyush Wani, Bachelor of Pharmacy student",
   email: "piyushwani345@gmail.com",
