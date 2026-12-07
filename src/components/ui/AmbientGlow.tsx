@@ -9,8 +9,8 @@ type AmbientGlowProps = {
 };
 
 /**
- * Ultra-soft atmospheric gradient washes that gently drift behind hero and
- * dark-surface sections to add warmth and depth without visual noise.
+ * Ultra-soft atmospheric gradient washes combining warm sunlit amber-sand and
+ * muted teal to add warmth and depth without visual noise.
  */
 export function AmbientGlow({
   variant = "light",
@@ -37,7 +37,7 @@ export function AmbientGlow({
         }}
         className={cn(
           "absolute -top-28 right-[8%] h-80 w-80 rounded-full blur-3xl sm:h-[26rem] sm:w-[26rem]",
-          variant === "dark" ? "bg-teal/16" : "bg-teal/12"
+          variant === "dark" ? "bg-warm/18" : "bg-warm/16"
         )}
       />
 
@@ -54,7 +54,7 @@ export function AmbientGlow({
         }}
         className={cn(
           "absolute -bottom-32 left-[4%] h-72 w-72 rounded-full blur-3xl sm:h-96 sm:w-96",
-          variant === "dark" ? "bg-ivory/7" : "bg-navy/[0.045]"
+          variant === "dark" ? "bg-teal/15" : "bg-teal/12"
         )}
       />
     </div>

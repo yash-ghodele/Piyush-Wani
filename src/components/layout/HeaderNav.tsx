@@ -116,7 +116,7 @@ export function HeaderNav({ items }: HeaderNavProps) {
                       stiffness: 380,
                       damping: 34,
                     }}
-                    className="absolute inset-0 rounded-lg border border-stone/80 bg-white shadow-2xs"
+                    className="absolute inset-0 rounded-lg border border-stone/80 bg-card shadow-2xs"
                   />
                 ) : null}
               </Link>

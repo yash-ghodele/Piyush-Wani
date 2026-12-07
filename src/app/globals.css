@@ -1,15 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --bg-ivory: #F5F3EE;
-  --surface-white: #FFFFFF;
-  --surface-quiet: #ECE8DF;
-  --ink-navy: #142B3A;
-  --ink-charcoal: #252A2D;
-  --ink-muted: #525B60;
+  --bg-ivory: #F6F1E7;
+  --surface-white: #FCF9F2;
+  --surface-quiet: #EFE7D8;
+  --ink-navy: #172B38;
+  --ink-charcoal: #2B2723;
+  --ink-muted: #5E564C;
   --accent-teal: #5C8580;
   --accent-teal-accessible: #365B57;
-  --border-stone: #D8D2C7;
+  --accent-warm: #B88454;
+  --border-stone: #DDD2C1;
 
   /* shadcn/ui semantic tokens mapped to The Scientific Editorial palette */
   --background: var(--bg-ivory);
@@ -41,6 +42,7 @@
   --color-ink-muted: var(--ink-muted);
   --color-teal: var(--accent-teal);
   --color-teal-dark: var(--accent-teal-accessible);
+  --color-warm: var(--accent-warm);
   --color-stone: var(--border-stone);
   --color-quiet: var(--surface-quiet);
 
