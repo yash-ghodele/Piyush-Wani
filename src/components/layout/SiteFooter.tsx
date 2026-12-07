@@ -4,8 +4,8 @@ import { profile } from "@/content/profile";
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-stone bg-ivory py-9 text-charcoal">
-      <div className="mx-auto flex max-w-[1120px] flex-col gap-6 px-4 sm:px-8 md:flex-row md:items-end md:justify-between">
+    <footer className="border-t border-stone bg-ivory py-7 text-charcoal sm:py-8">
+      <div className="mx-auto flex max-w-[1080px] flex-col gap-5 px-4 sm:px-8 md:flex-row md:items-end md:justify-between">
         <div>
           <p className="font-mono text-xs font-medium uppercase tracking-[0.22em] text-navy">
             {profile.displayName.toUpperCase()}

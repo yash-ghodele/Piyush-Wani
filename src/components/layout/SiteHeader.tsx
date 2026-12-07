@@ -17,7 +17,7 @@ const NAV_ITEMS: NavItem[] = [
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-stone bg-ivory/90 backdrop-blur-md">
-      <div className="relative mx-auto flex h-15 max-w-[1120px] items-center justify-between px-4 sm:h-16 sm:px-8">
+      <div className="relative mx-auto flex h-15 max-w-[1080px] items-center justify-between px-4 sm:h-16 sm:px-8">
         <Link
           href="/"
           className="group inline-flex items-baseline gap-2.5 text-navy"

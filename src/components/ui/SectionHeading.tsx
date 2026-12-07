@@ -18,15 +18,15 @@ export function SectionHeading({
   return (
     <div className={cn("max-w-2xl", className)}>
       {eyebrow ? (
-        <p className="font-mono text-xs uppercase tracking-[0.18em] text-teal-dark mb-3">
+        <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-teal-dark mb-2">
           {eyebrow}
         </p>
       ) : null}
-      <Heading className="font-serif text-[1.75rem] sm:text-4xl tracking-tight text-navy leading-[1.2] sm:leading-[1.18]">
+      <Heading className="font-serif text-2xl sm:text-[2rem] tracking-tight text-navy leading-[1.2]">
         {title}
       </Heading>
       {description ? (
-        <p className="mt-4 text-base sm:text-lg leading-relaxed text-muted-foreground prose-measure">
+        <p className="mt-2.5 text-sm sm:text-base leading-relaxed text-muted-foreground prose-measure">
           {description}
         </p>
       ) : null}

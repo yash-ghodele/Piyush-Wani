@@ -27,13 +27,13 @@ export function SectionContainer({
     <section
       id={id}
       className={cn(
-        "scroll-mt-20 py-10 sm:py-14",
+        "scroll-mt-16 py-9 sm:py-12",
         bordered && "border-t border-stone",
         surfaceClasses,
         className
       )}
     >
-      <div className="mx-auto w-full max-w-[1120px] px-4 sm:px-8">{children}</div>
+      <div className="mx-auto w-full max-w-[1080px] px-4 sm:px-8">{children}</div>
     </section>
   );
 }
