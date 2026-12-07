@@ -11,7 +11,7 @@ export function MilestoneTimeline() {
         <SectionHeading
           eyebrow="Conferences, Summits & Volunteering"
           title="Milestones and participation"
-          description="Selected conferences, learning programs, and volunteering contributions—labeled by exact participation role."
+          description="Conferences, summits, training, and volunteering roles."
         />
       </Reveal>
 

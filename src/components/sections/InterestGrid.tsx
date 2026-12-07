@@ -10,16 +10,16 @@ export function InterestGrid() {
       <Reveal>
         <SectionHeading
           eyebrow="Areas of Exploration"
-          title="Developing breadth across science, communication, and impact."
-          description="Core themes guiding my current coursework, writing, and participation—presented as active areas of study and exploration."
+          title="Science, communication, and impact."
+          description="Key themes guiding my coursework, writing, and initiatives."
         />
       </Reveal>
 
-      <div className="mt-10 grid gap-5 sm:grid-cols-2">
+      <div className="mt-7 grid gap-4 sm:grid-cols-2">
         {interestAreas.map((area, idx) => (
           <Reveal key={area.id} delayMs={idx * 65} className="h-full">
             <SpotlightCard className="h-full">
-              <article className="flex h-full flex-col justify-between p-6 sm:p-7">
+              <article className="flex h-full flex-col justify-between p-5 sm:p-6">
                 <div>
                   <div className="flex items-center justify-between gap-4">
                     <span className="font-mono text-xs font-medium text-teal-dark">
@@ -29,7 +29,7 @@ export function InterestGrid() {
                       {area.tag}
                     </span>
                   </div>
-                  <div className="mt-4 h-px w-8 bg-teal transition-all duration-300 group-hover:w-16" />
+                  <div className="mt-4 h-px w-8 bg-warm/70 transition-all duration-300 group-hover:w-16" />
                   <h3 className="mt-4 font-serif text-xl sm:text-2xl text-navy">
                     {area.title}
                   </h3>

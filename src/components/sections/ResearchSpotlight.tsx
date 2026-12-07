@@ -11,11 +11,11 @@ export function ResearchSpotlight() {
         <SectionHeading
           eyebrow="Research & Scientific Writing"
           title="Research spotlight"
-          description="Scientific writing and manuscript work, represented with verified status and transparent scope."
+          description="Scientific writing and manuscript work with verified status."
         />
       </Reveal>
 
-      <div className="mt-10 space-y-6">
+      <div className="mt-7 space-y-5">
         {researchItems.map((item) => (
           <Reveal key={item.slug}>
             <ResearchCard item={item} />

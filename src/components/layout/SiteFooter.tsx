@@ -4,8 +4,8 @@ import { profile } from "@/content/profile";
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-stone bg-ivory py-12 text-charcoal">
-      <div className="mx-auto flex max-w-[1160px] flex-col gap-8 px-4 sm:px-8 md:flex-row md:items-end md:justify-between">
+    <footer className="border-t border-stone bg-ivory py-9 text-charcoal">
+      <div className="mx-auto flex max-w-[1120px] flex-col gap-6 px-4 sm:px-8 md:flex-row md:items-end md:justify-between">
         <div>
           <p className="font-mono text-xs font-medium uppercase tracking-[0.22em] text-navy">
             {profile.displayName.toUpperCase()}
@@ -14,9 +14,7 @@ export function SiteFooter() {
             {profile.descriptor}
           </p>
           <p className="mt-3 max-w-md text-xs leading-relaxed text-muted-foreground">
-            Personal academic and professional portfolio. All listed educational,
-            internship, and research records reflect baseline documentation
-            maintained for accuracy.
+            Personal portfolio · Verified baseline academic and professional records.
           </p>
         </div>
 
@@ -51,7 +49,7 @@ export function SiteFooter() {
               <li>
                 <Link
                   href="/#top"
-                  className="inline-flex items-center gap-1 rounded-md border border-stone bg-white px-2.5 py-1 font-mono text-[11px] uppercase tracking-wider text-navy transition-colors hover:border-navy"
+                  className="inline-flex items-center gap-1 rounded-md border border-stone bg-card px-2.5 py-1 font-mono text-[11px] uppercase tracking-wider text-navy transition-colors hover:border-navy"
                 >
                   <span>Top</span>
                   <ArrowUp className="h-3 w-3" aria-hidden="true" />

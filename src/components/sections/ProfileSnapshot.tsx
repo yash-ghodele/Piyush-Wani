@@ -14,14 +14,14 @@ export function ProfileSnapshot() {
   ];
 
   return (
-    <SectionContainer surface="white" className="py-12 sm:py-16">
+    <SectionContainer surface="white" className="py-9 sm:py-12">
       <Reveal>
-        <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
+        <div className="grid gap-8 lg:grid-cols-12 lg:items-start">
           <div className="lg:col-span-5">
             <p className="font-mono text-xs uppercase tracking-[0.18em] text-teal-dark">
               Profile Snapshot
             </p>
-            <h2 className="mt-3 font-serif text-2xl sm:text-3xl leading-snug text-navy">
+            <h2 className="mt-2.5 font-serif text-2xl sm:text-3xl leading-snug text-navy">
               {profile.introHeading}
             </h2>
           </div>
@@ -31,7 +31,7 @@ export function ProfileSnapshot() {
               {profile.introBody}
             </p>
 
-            <dl className="mt-8 grid grid-cols-2 gap-y-5 border-t border-stone pt-6 sm:grid-cols-4 sm:divide-x sm:divide-stone">
+            <dl className="mt-6 grid grid-cols-2 gap-y-4 border-t border-stone pt-5 sm:grid-cols-4 sm:divide-x sm:divide-stone">
               {facts.map((fact, idx) => (
                 <div
                   key={fact.label}

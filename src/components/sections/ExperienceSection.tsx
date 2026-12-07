@@ -10,12 +10,12 @@ export function ExperienceSection() {
       <Reveal>
         <SectionHeading
           eyebrow="Industry Exposure"
-          title="Practical pharmaceutical experience"
-          description="Applying academic learning within quality-focused industry systems and structured documentation environments."
+          title="Pharmaceutical experience"
+          description="Hands-on exposure to industry quality systems and documentation."
         />
       </Reveal>
 
-      <div className="mt-10 space-y-6">
+      <div className="mt-7 space-y-5">
         {experienceList.map((item) => (
           <Reveal key={item.slug}>
             <ExperienceCard item={item} />

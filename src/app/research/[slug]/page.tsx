@@ -44,7 +44,7 @@ export default async function ResearchDetailPage({ params }: PageProps) {
   }
 
   return (
-    <article className="bg-ivory py-9 sm:py-20">
+    <article className="bg-ivory py-8 sm:py-14">
       <div className="mx-auto max-w-[920px] px-4 sm:px-8">
         <Link
           href="/#research"
@@ -109,7 +109,7 @@ export default async function ResearchDetailPage({ params }: PageProps) {
             </section>
 
             {item.verificationNote ? (
-              <aside className="rounded-2xl border border-stone bg-white p-6">
+              <aside className="rounded-2xl border border-stone bg-card p-6">
                 <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-[0.14em] text-teal-dark">
                   <Info className="h-4 w-4" aria-hidden="true" />
                   <span>Accuracy &amp; Publication Notice</span>
@@ -122,7 +122,7 @@ export default async function ResearchDetailPage({ params }: PageProps) {
           </div>
 
           <aside className="lg:col-span-4">
-            <div className="rounded-2xl border border-stone bg-white p-6">
+            <div className="rounded-2xl border border-stone bg-card p-6">
               <p className="font-mono text-xs uppercase tracking-[0.16em] text-teal-dark">
                 Record Metadata
               </p>

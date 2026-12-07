@@ -11,11 +11,11 @@ export function SkillsSection() {
         <SectionHeading
           eyebrow="Capabilities"
           title="Skills and capabilities"
-          description="Research, analytical, digital, and visual communication capabilities across academic and collaborative work."
+          description="Core research, analytical, digital, and visual skills."
         />
       </Reveal>
 
-      <div className="mt-10 grid gap-5 md:grid-cols-3">
+      <div className="mt-7 grid gap-4 md:grid-cols-3">
         {skillGroups.map((group, idx) => (
           <Reveal key={group.id} delayMs={idx * 70} className="h-full">
             <SkillGroup group={group} />

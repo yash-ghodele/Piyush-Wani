@@ -12,8 +12,8 @@ type ResearchCardProps = {
 export function ResearchCard({ item }: ResearchCardProps) {
   return (
     <SpotlightCard>
-      <article className="p-5 sm:p-10">
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-stone pb-4 sm:pb-5">
+      <article className="p-5 sm:p-7">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-stone pb-4">
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground sm:text-xs sm:tracking-[0.16em]">
             <FileText className="h-4 w-4 text-teal-dark" aria-hidden="true" />
             <span>{item.type}</span>

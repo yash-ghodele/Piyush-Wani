@@ -23,15 +23,15 @@ export function MilestoneItem({ item, index }: MilestoneItemProps) {
       }}
       className="group relative pl-6 sm:pl-9"
     >
-      {/* Precision timeline node with soft hover halo */}
+      {/* Precision timeline node with soft warm hover halo */}
       <span
         aria-hidden="true"
-        className="absolute left-0 top-1.5 flex h-3.5 w-3.5 items-center justify-center rounded-full border border-stone bg-white transition-all duration-300 group-hover:border-teal-dark group-hover:shadow-[0_0_0_5px_rgba(92,133,128,0.14)]"
+        className="absolute left-0 top-1.5 flex h-3.5 w-3.5 items-center justify-center rounded-full border border-stone bg-card transition-all duration-300 group-hover:border-warm group-hover:shadow-[0_0_0_5px_rgba(184,132,84,0.16)]"
       >
         <span className="h-1.5 w-1.5 rounded-full bg-teal-dark transition-transform duration-300 group-hover:scale-125" />
       </span>
 
-      <div className="mx-0 grid gap-3 rounded-xl border border-transparent px-2.5 py-2.5 transition-all duration-300 group-hover:border-stone/70 group-hover:bg-ivory/75 group-hover:shadow-[0_4px_20px_-10px_rgba(20,43,58,0.07)] sm:-mx-4 sm:grid-cols-12 sm:gap-6 sm:px-4 sm:py-4">
+      <div className="mx-0 grid gap-2.5 rounded-xl border border-transparent px-2.5 py-2 transition-all duration-300 group-hover:border-stone/70 group-hover:bg-ivory/80 group-hover:shadow-[0_4px_20px_-10px_rgba(48,36,24,0.07)] sm:-mx-4 sm:grid-cols-12 sm:gap-6 sm:px-4 sm:py-3">
         <div className="sm:col-span-4 lg:col-span-3">
           <StatusBadge label={item.participationType} tone="neutral" />
           {item.date ? (

@@ -10,26 +10,20 @@ import { Separator } from "@/components/ui/separator";
 export function AboutEducationSection() {
   return (
     <SectionContainer id="about" surface="ivory">
-      <div className="grid gap-12 lg:grid-cols-12 lg:items-start">
-        <div className="lg:col-span-6">
+      <div className="grid gap-8 lg:grid-cols-12 lg:items-center lg:gap-10">
+        <div className="lg:col-span-5">
           <Reveal>
             <SectionHeading
               eyebrow="About & Academic Background"
               title={profile.introTheme}
             />
-            <div className="mt-6 space-y-4 text-base leading-relaxed text-charcoal prose-measure">
+            <div className="mt-5 text-base leading-relaxed text-charcoal prose-measure">
               <p>{profile.shortBio}</p>
-              <p>
-                My focus is on building a steady, evidence-based foundation across
-                pharmaceutical sciences—combining undergraduate coursework with
-                quality systems exposure, scientific literature synthesis, and
-                dialogue across wider healthcare and sustainability forums.
-              </p>
             </div>
           </Reveal>
         </div>
 
-        <div className="lg:col-span-6">
+        <div className="lg:col-span-7">
           <Reveal delayMs={80}>
             <Card>
               <CardHeader className="pb-0">
@@ -39,7 +33,7 @@ export function AboutEducationSection() {
                 </div>
               </CardHeader>
 
-              <CardContent className="mt-6 space-y-6">
+              <CardContent className="mt-4 space-y-5">
                 {educationList[0] ? (
                   <article>
                     <div className="flex flex-wrap items-baseline justify-between gap-2">

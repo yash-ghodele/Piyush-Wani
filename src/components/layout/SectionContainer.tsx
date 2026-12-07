@@ -18,8 +18,8 @@ export function SectionContainer({
 }: SectionContainerProps) {
   const surfaceClasses = {
     ivory: "bg-ivory text-charcoal",
-    white: "bg-white text-charcoal",
-    quiet: "bg-quiet/60 text-charcoal",
+    white: "bg-card text-charcoal",
+    quiet: "bg-quiet/65 text-charcoal",
     navy: "bg-navy text-ivory",
   }[surface];
 
@@ -27,13 +27,13 @@ export function SectionContainer({
     <section
       id={id}
       className={cn(
-        "scroll-mt-20 py-12 sm:py-20",
+        "scroll-mt-20 py-10 sm:py-14",
         bordered && "border-t border-stone",
         surfaceClasses,
         className
       )}
     >
-      <div className="mx-auto w-full max-w-[1160px] px-4 sm:px-8">{children}</div>
+      <div className="mx-auto w-full max-w-[1120px] px-4 sm:px-8">{children}</div>
     </section>
   );
 }

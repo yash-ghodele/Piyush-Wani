@@ -43,7 +43,7 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
   }
 
   return (
-    <article className="bg-ivory py-9 sm:py-20">
+    <article className="bg-ivory py-8 sm:py-14">
       <div className="mx-auto max-w-[920px] px-4 sm:px-8">
         <Link
           href="/#experience"
@@ -86,7 +86,7 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
                 {item.focusAreas.map((area) => (
                   <li
                     key={area}
-                    className="rounded-xl border border-stone bg-white px-4 py-3 text-sm font-medium text-navy"
+                    className="rounded-xl border border-stone bg-card px-4 py-3 text-sm font-medium text-navy"
                   >
                     {area}
                   </li>
@@ -116,7 +116,7 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
           </div>
 
           <aside className="lg:col-span-4">
-            <div className="rounded-2xl border border-stone bg-white p-6">
+            <div className="rounded-2xl border border-stone bg-card p-6">
               <p className="font-mono text-xs uppercase tracking-[0.16em] text-teal-dark">
                 Internship Record
               </p>
