@@ -56,7 +56,7 @@ export function HeroSection() {
       id="top"
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
-      className="relative overflow-hidden bg-ivory pt-8 pb-12 sm:pt-14 sm:pb-16"
+      className="relative flex min-h-[calc(100svh-4rem)] items-center overflow-hidden bg-ivory py-8 sm:py-12"
     >
       <HeroVideoBackdrop />
       <AmbientGlow variant="light" />
@@ -68,7 +68,7 @@ export function HeroSection() {
         className="pointer-events-none absolute inset-0"
       />
 
-      <div className="relative mx-auto grid max-w-[1120px] items-center gap-8 px-4 sm:gap-10 sm:px-8 lg:grid-cols-12 lg:gap-10">
+      <div className="relative mx-auto grid w-full max-w-[1080px] items-center gap-7 px-4 sm:gap-9 sm:px-8 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-7">
           <motion.p
             {...fadeUp(0)}

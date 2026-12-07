@@ -15,7 +15,7 @@ export function ResearchSpotlight() {
         />
       </Reveal>
 
-      <div className="mt-7 space-y-5">
+      <div className="mt-5 space-y-4">
         {researchItems.map((item) => (
           <Reveal key={item.slug}>
             <ResearchCard item={item} />

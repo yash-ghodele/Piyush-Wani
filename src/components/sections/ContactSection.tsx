@@ -19,25 +19,25 @@ export function ContactSection() {
       />
 
       <Reveal>
-        <div className="relative grid gap-10 lg:grid-cols-12 lg:items-center">
+        <div className="relative grid gap-6 lg:grid-cols-12 lg:items-center lg:gap-8">
           <div className="lg:col-span-6">
-            <p className="font-mono text-xs uppercase tracking-[0.18em] text-stone">
+            <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-stone">
               Contact &amp; Enquiries
             </p>
-            <h2 className="mt-3 font-serif text-3xl sm:text-4xl leading-tight text-ivory">
+            <h2 className="mt-2 font-serif text-2xl sm:text-3xl leading-tight text-ivory">
               {profile.contactHeading}
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-stone prose-measure">
+            <p className="mt-2.5 text-sm sm:text-base leading-relaxed text-stone prose-measure">
               {profile.contactBody}
             </p>
             {profile.location ? (
-              <p className="mt-4 font-mono text-xs text-stone">
+              <p className="mt-3 font-mono text-xs text-stone">
                 Based in {profile.location}
               </p>
             ) : null}
           </div>
 
-          <div className="rounded-2xl border border-ivory/20 bg-ivory/6 p-4 sm:p-7 backdrop-blur-xs lg:col-span-6">
+          <div className="rounded-2xl border border-ivory/20 bg-ivory/6 p-4 sm:p-5 backdrop-blur-xs lg:col-span-6">
             <ContactActions
               email={profile.email}
               phone={profile.phone}

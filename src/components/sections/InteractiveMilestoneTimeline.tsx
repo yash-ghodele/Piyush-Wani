@@ -41,7 +41,7 @@ export function InteractiveMilestoneTimeline({
   );
 
   return (
-    <div className="mt-8">
+    <div className="mt-5">
       <Tabs
         value={activeFilter}
         onValueChange={(value) => setActiveFilter(value as FilterKey)}
@@ -74,14 +74,14 @@ export function InteractiveMilestoneTimeline({
         </TabsList>
       </Tabs>
 
-      <div className="relative mt-6">
+      <div className="relative mt-5">
         {/* Continuous vertical timeline rail */}
         <div
           aria-hidden="true"
-          className="absolute bottom-6 left-[6.5px] top-3 w-px bg-border"
+          className="absolute bottom-5 left-[6.5px] top-2.5 w-px bg-border"
         />
 
-        <ul className="space-y-2.5">
+        <ul className="space-y-1.5">
           <AnimatePresence mode="popLayout" initial={false}>
             {filteredItems.map((item, idx) => (
               <MilestoneItem key={item.id} item={item} index={idx} />

@@ -15,7 +15,7 @@ export function SkillsSection() {
         />
       </Reveal>
 
-      <div className="mt-7 grid gap-4 md:grid-cols-3">
+      <div className="mt-5 grid gap-3.5 md:grid-cols-3">
         {skillGroups.map((group, idx) => (
           <Reveal key={group.id} delayMs={idx * 70} className="h-full">
             <SkillGroup group={group} />

@@ -8,12 +8,12 @@ type SkillGroupProps = {
 export function SkillGroup({ group }: SkillGroupProps) {
   return (
     <SpotlightCard className="h-full">
-      <div className="p-5">
+      <div className="p-4 sm:p-5">
         <div className="h-px w-8 bg-warm/70 transition-all duration-300 group-hover:w-14" />
-        <h3 className="mt-3 font-serif text-xl text-navy">{group.title}</h3>
-        <p className="mt-1 text-sm text-muted-foreground">{group.description}</p>
+        <h3 className="mt-2.5 font-serif text-lg sm:text-xl text-navy">{group.title}</h3>
+        <p className="mt-1 text-xs sm:text-sm text-muted-foreground">{group.description}</p>
 
-        <ul className="mt-4 space-y-3 border-t border-stone pt-4">
+        <ul className="mt-3 space-y-2.5 border-t border-stone pt-3">
           {group.items.map((skill) => (
             <li key={skill.name} className="flex gap-2.5">
               <span

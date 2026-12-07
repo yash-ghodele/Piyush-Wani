@@ -12,8 +12,8 @@ type ResearchCardProps = {
 export function ResearchCard({ item }: ResearchCardProps) {
   return (
     <SpotlightCard>
-      <article className="p-5 sm:p-7">
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-stone pb-4">
+      <article className="p-4 sm:p-6">
+        <div className="flex flex-wrap items-center justify-between gap-2.5 border-b border-stone pb-3.5">
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground sm:text-xs sm:tracking-[0.16em]">
             <FileText className="h-4 w-4 text-teal-dark" aria-hidden="true" />
             <span>{item.type}</span>
@@ -31,17 +31,17 @@ export function ResearchCard({ item }: ResearchCardProps) {
           />
         </div>
 
-        <div className="mt-6 grid gap-8 lg:grid-cols-12">
+        <div className="mt-5 grid gap-6 lg:grid-cols-12">
           <div className="lg:col-span-8">
-            <h3 className="font-serif text-2xl sm:text-3xl leading-snug text-navy">
+            <h3 className="font-serif text-xl sm:text-2xl leading-snug text-navy">
               {item.title}
             </h3>
-            <p className="mt-4 text-base leading-relaxed text-charcoal prose-measure">
+            <p className="mt-2.5 text-sm sm:text-base leading-relaxed text-charcoal prose-measure">
               {item.summary}
             </p>
 
-            <div className="mt-6 flex flex-wrap items-center gap-4">
-              <Button asChild className="group/btn w-full sm:w-auto">
+            <div className="mt-5 flex flex-wrap items-center gap-3">
+              <Button asChild size="default" className="group/btn w-full sm:w-auto">
                 <Link href={`/research/${item.slug}`}>
                   <span>Read manuscript overview</span>
                   <ArrowRight
@@ -53,7 +53,7 @@ export function ResearchCard({ item }: ResearchCardProps) {
             </div>
           </div>
 
-          <aside className="rounded-xl border border-stone bg-ivory/75 p-5 lg:col-span-4">
+          <aside className="rounded-xl border border-stone bg-ivory/75 p-4 lg:col-span-4">
             <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-teal-dark">
               Status &amp; Verification
             </p>

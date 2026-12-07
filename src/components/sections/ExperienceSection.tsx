@@ -15,7 +15,7 @@ export function ExperienceSection() {
         />
       </Reveal>
 
-      <div className="mt-7 space-y-5">
+      <div className="mt-5 space-y-4">
         {experienceList.map((item) => (
           <Reveal key={item.slug}>
             <ExperienceCard item={item} />

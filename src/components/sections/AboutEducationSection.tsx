@@ -10,14 +10,14 @@ import { Separator } from "@/components/ui/separator";
 export function AboutEducationSection() {
   return (
     <SectionContainer id="about" surface="ivory">
-      <div className="grid gap-8 lg:grid-cols-12 lg:items-center lg:gap-10">
+      <div className="grid gap-6 lg:grid-cols-12 lg:items-center lg:gap-8">
         <div className="lg:col-span-5">
           <Reveal>
             <SectionHeading
               eyebrow="About & Academic Background"
               title={profile.introTheme}
             />
-            <div className="mt-5 text-base leading-relaxed text-charcoal prose-measure">
+            <div className="mt-3.5 text-sm sm:text-base leading-relaxed text-charcoal prose-measure">
               <p>{profile.shortBio}</p>
             </div>
           </Reveal>
@@ -27,17 +27,17 @@ export function AboutEducationSection() {
           <Reveal delayMs={80}>
             <Card>
               <CardHeader className="pb-0">
-                <div className="flex items-center gap-2.5 font-mono text-xs uppercase tracking-[0.16em] text-teal-dark">
+                <div className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-teal-dark sm:text-xs">
                   <GraduationCap className="h-4 w-4" aria-hidden="true" />
                   <span>Education</span>
                 </div>
               </CardHeader>
 
-              <CardContent className="mt-4 space-y-5">
+              <CardContent className="mt-3 space-y-4">
                 {educationList[0] ? (
                   <article>
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
-                      <h3 className="font-serif text-2xl text-navy">
+                      <h3 className="font-serif text-xl sm:text-2xl text-navy">
                         {educationList[0].qualification}
                       </h3>
                       <span className="font-mono text-xs text-muted-foreground">
@@ -46,11 +46,11 @@ export function AboutEducationSection() {
                     </div>
 
                     {educationList[0].department ? (
-                      <p className="mt-2 text-sm font-medium text-charcoal">
+                      <p className="mt-1.5 text-sm font-medium text-charcoal">
                         {educationList[0].department}
                       </p>
                     ) : null}
-                    <p className="mt-0.5 text-sm text-muted-foreground">
+                    <p className="mt-0.5 text-xs sm:text-sm text-muted-foreground">
                       {educationList[0].institution}
                       {educationList[0].location
                         ? ` · ${educationList[0].location}`
@@ -58,8 +58,8 @@ export function AboutEducationSection() {
                     </p>
 
                     {educationList[0].result ? (
-                      <div className="mt-5 flex flex-wrap items-center gap-3 rounded-xl border border-stone bg-ivory/70 px-4 py-3">
-                        <span className="font-mono text-xs uppercase tracking-[0.14em] text-teal-dark">
+                      <div className="mt-3.5 flex flex-wrap items-center gap-2.5 rounded-xl border border-stone bg-ivory/70 px-3.5 py-2.5">
+                        <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-teal-dark">
                           Academic Result
                         </span>
                         <span className="font-mono text-sm font-medium text-navy">
@@ -82,7 +82,7 @@ export function AboutEducationSection() {
                       <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-muted-foreground">
                         Earlier Education
                       </p>
-                      <ul className="mt-3 space-y-3">
+                      <ul className="mt-2.5 space-y-2">
                         {educationList.slice(1).map((edu) => (
                           <li
                             key={`${edu.institution}-${edu.qualification}`}
