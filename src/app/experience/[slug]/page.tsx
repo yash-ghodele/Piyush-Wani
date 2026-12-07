@@ -43,8 +43,8 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
   }
 
   return (
-    <article className="bg-ivory py-8 sm:py-14">
-      <div className="mx-auto max-w-[920px] px-4 sm:px-8">
+    <article className="bg-ivory py-7 sm:py-11">
+      <div className="mx-auto max-w-[880px] px-4 sm:px-8">
         <Link
           href="/#experience"
           className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.14em] text-navy transition-colors hover:text-teal-dark"
@@ -53,7 +53,7 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
           <span>Back to experience</span>
         </Link>
 
-        <header className="mt-8 border-b border-stone pb-8">
+        <header className="mt-5 border-b border-stone pb-6">
           <div className="flex flex-wrap items-center gap-3">
             <StatusBadge label={item.period} tone="neutral" />
             <span className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-[0.14em] text-teal-dark">
@@ -62,27 +62,27 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
             </span>
           </div>
 
-          <h1 className="mt-5 font-serif text-[1.85rem] sm:text-5xl leading-[1.16] sm:leading-[1.15] tracking-tight text-navy">
+          <h1 className="mt-4 font-serif text-2xl sm:text-[2.25rem] leading-[1.18] tracking-tight text-navy">
             {item.organization}
           </h1>
         </header>
 
-        <div className="mt-10 grid gap-10 lg:grid-cols-12">
-          <div className="space-y-8 lg:col-span-8">
+        <div className="mt-7 grid gap-7 lg:grid-cols-12">
+          <div className="space-y-6 lg:col-span-8">
             <section aria-labelledby="summary-heading">
-              <h2 id="summary-heading" className="font-serif text-2xl text-navy">
+              <h2 id="summary-heading" className="font-serif text-xl sm:text-2xl text-navy">
                 Overview
               </h2>
-              <p className="mt-3 text-base leading-relaxed text-charcoal prose-measure">
+              <p className="mt-2.5 text-sm sm:text-base leading-relaxed text-charcoal prose-measure">
                 {item.description}
               </p>
             </section>
 
             <section aria-labelledby="focus-heading">
-              <h2 id="focus-heading" className="font-serif text-2xl text-navy">
+              <h2 id="focus-heading" className="font-serif text-xl sm:text-2xl text-navy">
                 Key Focus Areas
               </h2>
-              <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+              <ul className="mt-3 grid gap-2.5 sm:grid-cols-2">
                 {item.focusAreas.map((area) => (
                   <li
                     key={area}
