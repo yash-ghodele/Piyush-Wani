@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+:root {
+  --bg-ivory: #F5F3EE;
+  --surface-white: #FFFFFF;
+  --surface-quiet: #ECE8DF;
+  --ink-navy: #142B3A;
+  --ink-charcoal: #252A2D;
+  --ink-muted: #525B60;
+  --accent-teal: #5C8580;
+  --accent-teal-accessible: #365B57;
+  --border-stone: #D8D2C7;
+
+  /* shadcn/ui semantic tokens mapped to The Scientific Editorial palette */
+  --background: var(--bg-ivory);
+  --foreground: var(--ink-charcoal);
+  --card: var(--surface-white);
+  --card-foreground: var(--ink-charcoal);
+  --popover: var(--surface-white);
+  --popover-foreground: var(--ink-charcoal);
+  --primary: var(--ink-navy);
+  --primary-foreground: var(--bg-ivory);
+  --secondary: var(--surface-quiet);
+  --secondary-foreground: var(--ink-navy);
+  --muted: var(--surface-quiet);
+  --muted-foreground: var(--ink-muted);
+  --accent: var(--surface-quiet);
+  --accent-foreground: var(--ink-navy);
+  --destructive: #9E2A2B;
+  --destructive-foreground: #FFFFFF;
+  --border: var(--border-stone);
+  --input: var(--border-stone);
+  --ring: var(--ink-navy);
+  --radius: 0.75rem;
+}
+
+@theme inline {
+  --color-ivory: var(--bg-ivory);
+  --color-navy: var(--ink-navy);
+  --color-charcoal: var(--ink-charcoal);
+  --color-ink-muted: var(--ink-muted);
+  --color-teal: var(--accent-teal);
+  --color-teal-dark: var(--accent-teal-accessible);
+  --color-stone: var(--border-stone);
+  --color-quiet: var(--surface-quiet);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-ivory);
+  color: var(--ink-charcoal);
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background-color: var(--bg-ivory);
+  color: var(--ink-charcoal);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+::selection {
+  background-color: #142B3A;
+  color: #F5F3EE;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink-navy);
+  outline-offset: 3px;
+}
+
+/* Editorial grid hairline helper */
+.editorial-rule {
+  border-color: var(--border-stone);
+}
+
+/* Measure for long-form readable editorial paragraphs */
+.prose-measure {
+  max-width: 65ch;
+}
